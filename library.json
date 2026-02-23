@@ -62,5 +62,67 @@
     "vib_20_vib_rel_g3": "vib/Hohner-Special20_Vib_rel_G3.wav",
     "vib_20_vib_rel_g4": "vib/Hohner-Special20_Vib_rel_G4.wav",
     "vib_20_vib_rel_g5": "vib/Hohner-Special20_Vib_rel_G5.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "C3",
+      "sample": "normal_20_normal_c3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "normal_20_normal_e3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "soft_20_soft_g3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "normal_20_normal_c4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E4",
+      "sample": "normal_20_normal_e4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G4",
+      "sample": "normal_20_normal_g4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "normal_20_normal_c5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "normal_20_normal_e5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "normal_20_normal_g5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "normal_20_normal_c6",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
